@@ -71,6 +71,11 @@
     font-size: 0.85rem; font-family: system-ui, sans-serif; color: rgba(255,255,255,.85);
     text-align: center;
   }
+  .efmo-photo {
+    flex: 1 1 100%; height: clamp(140px, 22vw, 220px); min-height: 0;
+    object-position: center 72%;
+  }
+  .video-embed { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
   .choir-poster {
     display: block; width: 100%; max-width: 420px; height: auto;
     margin: 1.5rem auto; border-radius: 10px;
@@ -219,11 +224,17 @@
   </div>
   <div class="wrap">
     <div class="photos">
-      <img class="photo p3" src="images/EFMOlivepic.jpg" alt="Orchestra in session" />
+      <img class="photo p3 efmo-photo" src="images/EFMOlivepic.jpg" alt="European Folk Music Orchestra performing together" />
     </div>
 
     <h2>Play with us</h2>
     <p>EFMO meets weekly in Marsden to play traditional folk music from across Europe. All skill levels and all acoustic instruments are welcome. Tunes are chosen and arranged <em>democratically</em> — this is your orchestra as much as anyone's.</p>
+
+    <div class="card">
+      <h2>Watch EFMO</h2>
+      <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/gkiQpqIEwOw" title="European folk music performance on YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p style="margin-top:0.8rem"><a href="https://www.youtube.com/watch?v=gkiQpqIEwOw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a></p>
+    </div>
 
     <div class="card">
       <h2>Practical bits</h2>
