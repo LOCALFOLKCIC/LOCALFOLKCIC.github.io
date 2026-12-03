@@ -80,6 +80,11 @@
     display: block; width: 100%; max-width: 420px; height: auto;
     margin: 1.5rem auto; border-radius: 10px;
   }
+  .choir-posters { display: flex; align-items: flex-start; justify-content: center; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
+  .choir-posters .choir-poster { flex: 1 1 calc(50% - 0.5rem); margin: 0; }
+  @media (max-width: 560px) {
+    .choir-posters .choir-poster { flex-basis: 100%; }
+  }
   .p1 { background: repeating-linear-gradient(45deg, #3d5a3f, #3d5a3f 14px, #46654a 14px, #46654a 28px); }
   .p2 { background: repeating-linear-gradient(45deg, #b5473b, #b5473b 14px, #c25a4e 14px, #c25a4e 28px); }
   .p3 { background: repeating-linear-gradient(45deg, #8a6d3b, #8a6d3b 14px, #9c7d47 14px, #9c7d47 28px); }
@@ -212,7 +217,10 @@
       <p style="margin-top:1rem"><span class="hand">Just turn up or drop us a message and we'll make sure you get a warm welcome.</span></p>
       <button class="cta" onclick="show('contact')">Sign up / ask a question →</button>
     </div>
-    <img class="choir-poster" src="images/BirkbyCommChoirPoster4.jpg" alt="Birkby Community Choir poster" width="2480" height="3508" loading="lazy" />
+    <div class="choir-posters">
+      <img class="choir-poster" src="images/BirkbyCommChoirPoster4.jpg" alt="Birkby Community Choir poster" width="2480" height="3508" loading="lazy" />
+      <img class="choir-poster" src="images/BirkbyCommChoirPosterJanDraft3.jpg" alt="Birkby Community Choir January 2027 poster" width="2480" height="3508" loading="lazy" />
+    </div>
   </div>
 </section>
 
