@@ -76,6 +76,10 @@
     object-position: center 72%;
   }
   .video-embed { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
+  .video-embeds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  @media (max-width: 560px) {
+    .video-embeds { grid-template-columns: 1fr; }
+  }
   .choir-poster {
     display: block; width: 100%; max-width: 420px; height: auto;
     margin: 1.5rem auto; border-radius: 10px;
@@ -240,8 +244,16 @@
 
     <div class="card">
       <h2>Watch EFMO</h2>
-      <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/gkiQpqIEwOw" title="European folk music performance on YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p style="margin-top:0.8rem"><a href="https://www.youtube.com/watch?v=gkiQpqIEwOw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a></p>
+      <div class="video-embeds">
+        <div>
+          <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/gkiQpqIEwOw" title="European folk music performance on YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p style="margin-top:0.8rem"><a href="https://www.youtube.com/watch?v=gkiQpqIEwOw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a></p>
+        </div>
+        <div>
+          <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/qahMLELGyi4" title="European folk music performance on YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p style="margin-top:0.8rem"><a href="https://www.youtube.com/watch?v=qahMLELGyi4" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a></p>
+        </div>
+      </div>
     </div>
 
     <div class="card">
